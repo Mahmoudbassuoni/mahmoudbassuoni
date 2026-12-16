@@ -1,6 +1,6 @@
 # 👋 Hello, World! I'm Mahmoud Bassyouni
 
-🔬 **Senior Bioinformatician | PhD Researcher | Genomics & AI**
+🔬 **Senior Bioinformatician | Genomics & AI**
 
 I develop reproducible bioinformatics workflows and integrate genomic, functional annotation and expression data to support biological interpretation.
 
@@ -8,7 +8,7 @@ I develop reproducible bioinformatics workflows and integrate genomic, functiona
 - 🧬 Bachelor’s in Biomedical Sciences from Zewail City of Science and Technology
 - 📊 Master’s in Informatics from Nile University
 - 🎓 Both degrees recognised by the University of Porto, Portugal
-- 🌿 Currently pursuing a PhD at the University of Porto, with research based at CIIMAR
+- 🌿 Currently working as a fellow researcher at CIIMAR, University of Porto.
 
 ⚡ **What I Do**
 - **Genomic analysis:** WGS/WES workflows, variant calling, pharmacogenomic interpretation and reporting
